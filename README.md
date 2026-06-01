@@ -173,16 +173,15 @@ Currently, we only experiment with two KBs: Textbooks and StatPearls. You may wa
 For the use of PlainQAFact and PlainFact benchmark, please cite:
 ```
 @article{YOU2026105019,
-title = {PlainQAFact: Retrieval-augmented factual consistency evaluation metric for biomedical plain language summarization},
-journal = {Journal of Biomedical Informatics},
-volume = {178},
-pages = {105019},
-year = {2026},
-issn = {1532-0464},
-doi = {https://doi.org/10.1016/j.jbi.2026.105019},
-url = {https://www.sciencedirect.com/science/article/pii/S1532046426000432},
-author = {Zhiwen You and Yue Guo},
-keywords = {Plain language summarization, Factual consistency evaluation, Retrieval-augmented generation, Hallucination, Large language models}
+    title = {PlainQAFact: Retrieval-augmented factual consistency evaluation metric for biomedical plain language summarization},
+    journal = {Journal of Biomedical Informatics},
+    volume = {178},
+    pages = {105019},
+    year = {2026},
+    issn = {1532-0464},
+    doi = {https://doi.org/10.1016/j.jbi.2026.105019},
+    url = {https://www.sciencedirect.com/science/article/pii/S1532046426000432},
+    author = {Zhiwen You and Yue Guo}
 }
 ```
 ## Contact Information
